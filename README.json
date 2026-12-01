@@ -2572,7 +2572,7 @@
                 "open_issues": 0,
                 "owner": "jiaoshijie",
                 "repo": "undotree",
-                "stars": 372,
+                "stars": 373,
                 "topics": [
                   "neovim-plugin",
                   "neovim-plugin-lua",
@@ -2622,7 +2622,7 @@
                 "open_issues": 0,
                 "owner": "XXiaoA",
                 "repo": "atone.nvim",
-                "stars": 192,
+                "stars": 193,
                 "topics": [
                   "neovim",
                   "neovim-plugin",
@@ -3474,8 +3474,8 @@
                     "id": 305332301,
                     "language": "Janet",
                     "license": "MIT",
-                    "last_commit": "2026-10-09T15:34:01Z",
-                    "open_issues": 21,
+                    "last_commit": "2026-11-30T16:47:48Z",
+                    "open_issues": 17,
                     "owner": "nvim-treesitter",
                     "repo": "nvim-treesitter-context",
                     "stars": 3245,
@@ -3574,7 +3574,7 @@
                 "open_issues": 2,
                 "owner": "bennypowers",
                 "repo": "nvim-regexplainer",
-                "stars": 757,
+                "stars": 759,
                 "topics": [
                   "lua",
                   "neovim",
@@ -3785,7 +3785,7 @@
                 "open_issues": 5,
                 "owner": "jbyuki",
                 "repo": "venn.nvim",
-                "stars": 1193,
+                "stars": 1194,
                 "topics": [
                   "ascii-art",
                   "ascii-graphics",
@@ -3998,7 +3998,7 @@
                 "id": 1353950444,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:11:38Z",
+                "last_commit": "2026-11-30T07:16:10Z",
                 "open_issues": 0,
                 "owner": "WKDSteve",
                 "repo": "hover.nvim",
@@ -4667,7 +4667,7 @@
                 "id": 1463453501,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-11-25T17:51:54Z",
+                "last_commit": "2026-12-01T02:35:09Z",
                 "open_issues": 0,
                 "owner": "amandarinduck",
                 "repo": "plasmid.nvim",
@@ -4686,7 +4686,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:03:11.580Z",
+    "last_updated": "2026-12-01T09:26:04.109Z",
     "original_repository_info": {
       "archived": false,
       "description": "My personal list of Neovim plugins",
@@ -4694,8 +4694,8 @@
       "id": 482552025,
       "language": "Shell",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-29T10:54:58Z",
-      "open_issues": 1,
+      "last_commit": "2026-11-30T09:32:29Z",
+      "open_issues": 0,
       "owner": "yutkat",
       "repo": "my-neovim-pluginlist",
       "stars": 832,
@@ -4706,7 +4706,7 @@
         "neovim-plugins"
       ]
     },
-    "original_repository_sha": "95c98dbf5cb6f0f22be9d67be47be982ca4a2037",
+    "original_repository_sha": "5cbb4740061d2c0737250d012d29c989d0515e23",
     "enhanced_repository": "enhansome/enhansome-my-neovim-pluginlist",
     "enhanced_repository_description": null,
     "title": "Awesome my neovim pluginlist with stars"
