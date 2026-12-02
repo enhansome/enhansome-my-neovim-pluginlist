@@ -42,7 +42,7 @@
                 "open_issues": 10,
                 "owner": "luukvbaal",
                 "repo": "statuscol.nvim",
-                "stars": 612,
+                "stars": 613,
                 "topics": [
                   "lua",
                   "neovim",
@@ -1586,27 +1586,6 @@
             },
             {
               "node_type": "item",
-              "title": "FLeWz/align-format.nvim",
-              "description": "FLeWz/align-format.nvim",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1315977624,
-                "language": "Lua",
-                "license": "GPL-2.0",
-                "last_commit": "2026-09-16T10:02:59Z",
-                "open_issues": 0,
-                "owner": "FLeWz",
-                "repo": "align-format.nvim",
-                "stars": 1,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T04:23:46.669Z"
-            },
-            {
-              "node_type": "item",
               "title": "tunachip/lazy-align.nvim",
               "description": "tunachip/lazy-align.nvim",
               "children": [],
@@ -2104,7 +2083,7 @@
                 "open_issues": 0,
                 "owner": "cpea2506",
                 "repo": "relative-toggle.nvim",
-                "stars": 37,
+                "stars": 38,
                 "topics": [
                   "lua",
                   "neovim",
@@ -3914,7 +3893,7 @@
                 "open_issues": 23,
                 "owner": "lewis6991",
                 "repo": "hover.nvim",
-                "stars": 744,
+                "stars": 745,
                 "topics": [
                   "neovim-plugin"
                 ]
@@ -4550,8 +4529,8 @@
                 "id": 1169557005,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:14:26Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T13:48:04Z",
+                "open_issues": 0,
                 "owner": "themakunga",
                 "repo": "tennant.nvim",
                 "stars": 4,
@@ -4667,7 +4646,7 @@
                 "id": 1463453501,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-12-01T02:35:09Z",
+                "last_commit": "2026-12-01T19:39:51Z",
                 "open_issues": 0,
                 "owner": "amandarinduck",
                 "repo": "plasmid.nvim",
@@ -4686,7 +4665,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:26:04.109Z",
+    "last_updated": "2026-12-02T16:15:55.821Z",
     "original_repository_info": {
       "archived": false,
       "description": "My personal list of Neovim plugins",
@@ -4694,11 +4673,11 @@
       "id": 482552025,
       "language": "Shell",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-30T09:32:29Z",
+      "last_commit": "2026-12-02T01:20:08Z",
       "open_issues": 0,
       "owner": "yutkat",
       "repo": "my-neovim-pluginlist",
-      "stars": 832,
+      "stars": 833,
       "topics": [
         "awesome-list",
         "github-pages",
@@ -4706,7 +4685,7 @@
         "neovim-plugins"
       ]
     },
-    "original_repository_sha": "5cbb4740061d2c0737250d012d29c989d0515e23",
+    "original_repository_sha": "0c1f1cd5fd45ffc0caabd593bc2a494a241568f0",
     "enhanced_repository": "enhansome/enhansome-my-neovim-pluginlist",
     "enhanced_repository_description": null,
     "title": "Awesome my neovim pluginlist with stars"
